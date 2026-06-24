@@ -1,4 +1,4 @@
-### 👋 Olá! Eu sou o Fernando (@Santox77)
+### 👋 Olá! Eu sou o Fernando (@saintsxz)
 
 - 👀 Tenho interesse em tecnologia, jogos e música  
 - 🌱 Atualmente estou aprendendo C, JavaScript e Python  
@@ -8,7 +8,7 @@
 ⚡ Curiosidade: gosto de explorar o funcionamento por trás dos jogos que eu jogo 🎮
 
 
-### 👋 Hi! I'm Fernando (@Santox77)
+### 👋 Hi! I'm Fernando (@saintsxz)
 
 - 👀 I'm interested in tech, games, and music  
 - 🌱 I'm currently learning C, JavaScript, and Python  
